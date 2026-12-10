@@ -82,6 +82,7 @@ export const supportedUsers = [
   // France
   { username: "SANKEOtrafic", id: "1074397922" },
   { username: "tisseo_officiel", id: "346471660" },
+  { username: "velotoulouse31", id: "1818206139214950400" },
   // United States
   { username: "ancpeoplemover", id: "199002356" },
   { username: "ctranvancouver", id: "260347897" },
